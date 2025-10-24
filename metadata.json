@@ -1,0 +1,5 @@
+{
+  "name": "NotebookLM Source Collector",
+  "description": "Conduct web searches using Gemini, select the most relevant results from multiple queries, and compile them into a single list of sources. This list can then be exported as a text file for use in other applications like NotebookLM.",
+  "requestFramePermissions": []
+}
